@@ -1,0 +1,5 @@
+node_modules/
+*.apk
+android-recovery/build/
+android-recovery/original/
+__pycache__/
